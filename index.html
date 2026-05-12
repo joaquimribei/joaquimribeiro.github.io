@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Joaquim Ribeiro - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- ================= CABEÇALHO ================= -->
+<header>
+    <div class="container cabecalho-conteudo">
+        <a href="#" class="logo">Joaquim Ribeiro<span></span></a>
+        <ul class="menu-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#habilidades-projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+    <!-- ================= INÍCIO ================= -->
+    <section id="inicio" class="hero">
+        <div class="container hero-flex">
+            <div class="hero-conteudo">
+                <h1>Olá, eu sou o <span class="destaque">Joaquim Ribeiro</span>.</h1>
+                <p>Desenvolvedor front-end em evolução, focado em interfaces limpas e responsivas. Busco aprender todos os dias, compartilhar o que sei sobre tecnologia, ajudar onde for preciso e estar disponível para os desafios da área.</p>
+                <a href="#habilidades-projetos" class="botao-primario">Ver projetos →</a>
+            </div>
+            <div class="hero-imagem">
+                <img src="foto.jpg" alt="Joaquim Ribeiro" class="foto-perfil">
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SOBRE MIM ================= -->
+    <section id="sobre">
+        <div class="container">
+            <h2 class="titulo-secao">Sobre mim</h2>
+            <div class="sobre-conteudo">
+                <p>Sou estudante do 3º ano do curso técnico em Informática na EEEP José de Barcelos, em Fortaleza. Tenho 17 anos e estou me preparando para entrar no ramo da tecnologia.</p>
+                <p style="margin-top: 1rem;">Sou movido pela curiosidade de entender como as coisas funcionam — desde sistemas operacionais até a criação de sites e aplicações web. Estou sempre em busca de aprender mais e evoluir como profissional.</p>
+                <p style="margin-top: 1rem;">Acredito que a programação é uma área que oferece muito aprendizado e crescimento. Quero aproveitar isso para construir conhecimento e, aos poucos, contribuir com soluções reais.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= HABILIDADES + PROJETOS LADO A LADO ================= -->
+    <section id="habilidades-projetos">
+        <div class="container">
+            <h2 class="titulo-secao">Habilidades & Projetos</h2>
+            <div class="habilidades-projetos-wrapper">
+                
+                <!-- COLUNA ESQUERDA: HABILIDADES -->
+                <div class="habilidades-coluna">
+                    <h3>Habilidades</h3>
+                    <div class="habilidades-grade">
+                        <span class="tag-habilidade">HTML5</span>
+                        <span class="tag-habilidade">CSS3</span>
+                        <span class="tag-habilidade">JavaScript (básico / em aprendizado)</span>
+                    </div>
+                    
+                    <h3>Ferramentas</h3>
+                    <div class="habilidades-grade">
+                        <span class="tag-habilidade">VS Code</span>
+                        <span class="tag-habilidade">Git & GitHub</span>
+                    </div>
+                    
+                    <h3>Idiomas</h3>
+                    <div class="habilidades-grade">
+                        <span class="tag-habilidade">Português (nativo)</span>
+                        <span class="tag-habilidade">Inglês técnico (leitura)</span>
+                    </div>
+                </div>
+
+                <!-- COLUNA DIREITA: PROJETOS (3 CARDS) -->
+                <div class="projetos-coluna">
+                    <div class="projetos-grade">
+                        <!-- Card Projeto 1: StylishFig -->
+                        <div class="card">
+                            <h3>StylishFig - Primeiro Projeto</h3>
+                            <div class="tecnologias">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+                            <p>Site completo com várias páginas, desenvolvido em dupla. Trabalhei na estrutura, identidade visual e organização do conteúdo.</p>
+                            <a href="https://joaquimribei.github.io/stylishfig" class="link-card" target="_blank">Ver mais →</a>
+                        </div>
+
+                        <!-- Card Projeto 2: Ranking TTX -->
+                        <div class="card">
+                            <h3>Ranking TTX - Tênis de Mesa</h3>
+                            <div class="tecnologias">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <p>Site interativo com ranking de jogadores e simulação de pontuação. Foi meu primeiro contato mais prático com JavaScript e manipulação do DOM.</p>
+                            <a href="https://joaquimribei.github.io/tenis-de-mesa-ranking" class="link-card" target="_blank">Ver mais →</a>
+                        </div>
+
+                        <!-- Card Projeto 3: Calculadora JS -->
+                        <div class="card">
+                            <h3>Calculadora JavaScript</h3>
+                            <div class="tecnologias">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <p>Calculadora funcional com operações básicas. Projeto simples para treinar lógica de programação, eventos e uso de funções em JS.</p>
+                            <a href="https://joaquimribei.github.io/calculadora-js" class="link-card" target="_blank">Ver mais →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section id="contato">
+        <div class="container">
+            <h2 class="titulo-secao">Contato</h2>
+            <div class="contato-info">
+                <p>📧 <strong>E-mail:</strong> <span id="email-usuario">jribeirobraz@gmail.com</span>
+                </p>
+                <p>🐙 <strong>GitHub:</strong> <a href="https://github.com/joaquimribei" target="_blank">github.com/joaquimribei</a></p>
+                <p>🔗 <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/joaquimribei" target="_blank">linkedin.com/in/joaquimribei</a></p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ================= RODAPÉ ================= -->
+<footer>
+    <div class="container">
+        <p>© 2026 Meu Portfólio | Joaquim Ribeiro.</p>
+    </div>
+</footer>
+
+</body>
+</html>

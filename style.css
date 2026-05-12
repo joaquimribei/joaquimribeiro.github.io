@@ -1,0 +1,375 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= CORES DO SITE ================= */
+:root {
+    --bg-primary: #0a0a0a;        /* Fundo principal (preto) */
+    --bg-secondary: #111111;      /* Fundo secundário (cards, seções) */
+    --text-primary: #ffffff;      /* Texto principal (branco) */
+    --text-secondary: #b0b0b0;    /* Texto secundário (cinza claro) */
+    --accent: #2E7D32;            /* Verde EGPCE */
+    --accent-hover: #1B5E20;      /* Verde escuro para hover */
+    --border: #2a2a2a;            /* Bordas sutis */
+    --font-main: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-main);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ================= CABEÇALHO ================= */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(10, 10, 10, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    z-index: 1000;
+    padding: 1rem 0;
+}
+
+.cabecalho-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.menu-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.menu-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.menu-links a:hover {
+    color: var(--accent);
+}
+
+/* ================= INTRODUÇÃO (FOTO ESQUERDA) ================= */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.hero-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.hero-imagem {
+    flex: 0.6;
+    display: flex;
+    justify-content: center;
+    order: 1; /* Foto na esquerda */
+}
+
+.hero-conteudo {
+    flex: 1;
+    order: 2; /* Texto na direita */
+}
+
+.hero-conteudo h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.destaque {
+    color: var(--accent);
+}
+
+.hero-conteudo p {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+/* FOTO DE PERFIL - CIRCULAR E LIMPA */
+.foto-perfil {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--accent);
+    box-shadow: 0 0 20px rgba(46, 125, 50, 0.2);
+    transition: transform 0.3s;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.02);
+}
+
+/* ================= BOTÃO PRIMÁRIO ================= */
+.botao-primario {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--text-primary);
+    padding: 0.8rem 1.8rem;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.botao-primario:hover {
+    background-color: var(--accent-hover);
+}
+
+/* ================= SEÇÕES ================= */
+section {
+    padding: 5rem 0;
+}
+
+.titulo-secao {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    border-left: 4px solid var(--accent);
+    padding-left: 1rem;
+}
+
+/* ================= SOBRE ================= */
+.sobre-conteudo {
+    max-width: 800px;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+}
+
+/* ================= PROJETOS - CARDS ================= */
+.projetos-grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.card .tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.tecnologias span {
+    background-color: rgba(46, 125, 50, 0.15);
+    color: var(--accent);
+    padding: 0.2rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.card p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.link-card {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ================= HABILIDADES (TAGS) ================= */
+.habilidades-grade {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.tag-habilidade {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    padding: 0.5rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+.tag-habilidade:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* ================= HABILIDADES & PROJETOS LADO A LADO ================= */
+.habilidades-projetos-wrapper {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.habilidades-coluna {
+    flex: 1;
+    min-width: 250px;
+    background-color: var(--bg-secondary);
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    /* Centraliza verticalmente a coluna */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.habilidades-coluna h3:first-of-type {
+    margin-top: 0;
+}
+
+.habilidades-coluna h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+    border-left: 2px solid var(--accent);
+    padding-left: 0.5rem;
+    margin: 1rem 0 0.5rem 0;
+}
+
+.projetos-coluna {
+    flex: 2;
+    min-width: 300px;
+}
+
+.projetos-coluna .projetos-grade {
+    margin-top: 0;
+}
+
+/* ================= CONTATO ================= */
+.contato-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.contato-info a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.contato-info a:hover {
+    color: var(--accent);
+}
+
+.botao-copiar {
+    background: none;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-left: 1rem;
+}
+
+.botao-copiar:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* ================= RODAPÉ ================= */
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 2rem 0;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+/* ================= RESPONSIVIDADE ================= */
+@media (max-width: 768px) {
+    .cabecalho-conteudo {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .hero-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-imagem {
+        order: 1;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-conteudo {
+        order: 2;
+    }
+    
+    .hero-conteudo h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-conteudo p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .titulo-secao {
+        font-size: 1.8rem;
+    }
+    
+    .foto-perfil {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .habilidades-projetos-wrapper {
+        flex-direction: column;
+    }
+    
+    .projetos-grade {
+        grid-template-columns: 1fr;
+    }
+}
